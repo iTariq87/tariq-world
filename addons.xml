@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addons>
+  <addon id="plugin.video.tariq.world" name="Tariq World" version="0.5.2" provider-name="Surprise_7">
+    <requires>
+      <import addon="xbmc.python" version="3.0.0" />
+      <import addon="plugin.video.themoviedb.helper" version="5.0.0" optional="true" />
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="main.py">
+      <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="ar">عالم طارق: مجموعات ومجلدات وكتالوجات مرتبة تتحدث تلقائيًا</summary>
+      <summary lang="en">Tariq World: nested collections, folders and self-updating catalogs</summary>
+      <description lang="ar">قسم كامل داخل واجهتك: حسب وقتك، اكتشف، المنصات والشبكات، ومجموعاتي. كوليكشن داخل كوليكشن، وكل كتالوج قائمة حية من TMDbHelper تشتغل بمصادرك الحالية. خفيفة، بدون خدمة خلفية وبدون استهلاك مفهرسات. منتقي صور بصري داخل الإضافة (تغيير الصور): تشوف الصورة قبل ما تختارها، 10 صور لكل قسم ومجلد من مصادرها (Kaptain وKollection وJoryuZero وUltraMax وXperience وNuvio) مع الشكر، والافتراضي خط رجعة. التحديثات عبر مستودع Tariq World داخل Kodi.</description>
+      <description lang="en">A full section inside your interface: For Your Moment, Discover, Platforms &amp; Networks, and My Collections. Collections inside collections; every catalog is a live TMDbHelper list played with your existing sources. Light, no background service, no indexer requests. Visual artwork picker inside the addon (Change Artwork): see each image before choosing, 10 per section/folder from their sources (Kaptain, Kollection, JoryuZero, UltraMax, Xperience, Nuvio), with thanks; default is the rollback. Updates via the Tariq World repository inside Kodi.</description>
+      <platform>all</platform>
+      <license>GPL-3.0-only</license>
+      <assets>
+        <icon>resources/icon_v0_5_2.png</icon>
+        <fanart>resources/fanart_v0_5_2.jpg</fanart>
+      </assets>
+      <news>v0.5.2: Visual artwork picker inside the addon (see images before choosing, click to apply, default rollback); Arabic settings strings fixed; repository OTA updates.</news>
+    </extension>
+  </addon>
+  <addon id="repository.tariq.world" name="Tariq World Repository" version="1.0.0" provider-name="Surprise_7">
+    <extension point="xbmc.addon.repository" name="Tariq World Repository">
+      <dir>
+        <info compressed="false">https://raw.githubusercontent.com/iTariq87/tariq-world/main/addons.xml</info>
+        <checksum>https://raw.githubusercontent.com/iTariq87/tariq-world/main/addons.xml.md5</checksum>
+        <datadir zip="true">https://raw.githubusercontent.com/iTariq87/tariq-world/main/</datadir>
+      </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="ar">مستودع تحديثات Tariq World</summary>
+      <summary lang="en">Tariq World updates repository</summary>
+      <description lang="ar">مستودع تحديثات إضافة Tariq World. ثبّته مرة واحدة، وبعدها تحدّث الإضافة من داخل Kodi وقت ما تبغى، بدون ملفات مضغوطة.</description>
+      <description lang="en">Repository for Tariq World addon updates. Install once; then update the addon from inside Kodi whenever you choose, no zip files.</description>
+      <platform>all</platform>
+      <license>GPL-3.0-only</license>
+      <assets>
+        <icon>resources/icon.png</icon>
+      </assets>
+    </extension>
+  </addon>
+</addons>
