@@ -11,15 +11,15 @@
     <extension point="xbmc.addon.metadata">
       <summary lang="ar">عالم طارق: مجموعات ومجلدات وكتالوجات مرتبة تتحدث تلقائيًا</summary>
       <summary lang="en">Tariq World: nested collections, folders and self-updating catalogs</summary>
-      <description lang="ar">قسم كامل داخل واجهتك: حسب وقتك، اكتشف، المنصات والشبكات، ومجموعاتي. كوليكشن داخل كوليكشن، وكل كتالوج قائمة حية من TMDbHelper تشتغل بمصادرك الحالية. خفيفة، بدون خدمة خلفية وبدون استهلاك مفهرسات. منتقي صور بصري داخل الإضافة (تغيير الصور): تشوف الصورة قبل ما تختارها، 10 صور لكل قسم ومجلد من مصادرها (Kaptain وKollection وJoryuZero وUltraMax وXperience وNuvio) مع الشكر، والافتراضي خط رجعة. التحديثات عبر مستودع Tariq World داخل Kodi.</description>
-      <description lang="en">A full section inside your interface: For Your Moment, Discover, Platforms &amp; Networks, and My Collections. Collections inside collections; every catalog is a live TMDbHelper list played with your existing sources. Light, no background service, no indexer requests. Visual artwork picker inside the addon (Change Artwork): see each image before choosing, 10 per section/folder from their sources (Kaptain, Kollection, JoryuZero, UltraMax, Xperience, Nuvio), with thanks; default is the rollback. Updates via the Tariq World repository inside Kodi.</description>
+      <description lang="ar">قسم كامل داخل واجهتك: حسب وقتك، اكتشف، المنصات والشبكات، ومجموعاتي. كوليكشن داخل كوليكشن، وكل كتالوج قائمة حية من TMDbHelper تشتغل بمصادرك الحالية. خفيفة، بدون خدمة خلفية وبدون استهلاك مفهرسات. منتقي صور بصري وتعديل داخل الإضافة (تغيير الصور والتعديل): تشوف الصورة قبل ما تختارها، تخفي وتظهر المجلدات، تشيل المكرر، والعقود مجلد واحد مغلق، 10 صور لكل قسم ومجلد من مصادرها (Kaptain وKollection وJoryuZero وUltraMax وXperience وNuvio) مع الشكر، والافتراضي خط رجعة. التحديثات عبر مستودع Tariq World داخل Kodi.</description>
+      <description lang="en">A full section inside your interface: For Your Moment, Discover, Platforms &amp; Networks, and My Collections. Collections inside collections; every catalog is a live TMDbHelper list played with your existing sources. Light, no background service, no indexer requests. Visual artwork picker and editing inside the addon (Artwork &amp; Edit): see each image before choosing, hide/show folders, remove duplicates, decades in one closed folder, 10 per section/folder from their sources (Kaptain, Kollection, JoryuZero, UltraMax, Xperience, Nuvio), with thanks; default is the rollback. Updates via the Tariq World repository inside Kodi.</description>
       <platform>all</platform>
       <license>GPL-3.0-only</license>
       <assets>
         <icon>resources/icon_v0_5_2.png</icon>
         <fanart>resources/fanart_v0_5_2.jpg</fanart>
       </assets>
-      <news>v0.5.2: Visual artwork picker inside the addon (see images before choosing, click to apply, default rollback); Arabic settings strings fixed; repository OTA updates.</news>
+      <news>v0.5.2: Visual artwork picker + in-addon edit controls (hide/show, remove duplicates, decades one closed folder); awards/decades artwork de-duplicated; Arabic settings fixed; repository OTA updates.</news>
     </extension>
   </addon>
   <addon id="repository.tariq.world" name="Tariq World Repository" version="1.0.0" provider-name="Surprise_7">
